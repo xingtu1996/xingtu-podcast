@@ -5,10 +5,9 @@
 - 收听：RSS https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/feed.xml （小宇宙 / 喜马拉雅 / Apple Podcasts 导入）
 - 免费精选 15 集：文稿在 `episodes/free/`，音频在 Release `free-15-v1`（文件名英文主题，中文对照见 Release 说明）
 - 付费合集：只公开目录与试听，完整音频不入公开仓
-- 文稿为真源，音频为合成播出文件；AI 生成说明：文稿由行途选题与审定，声音为 AI 合成
 - 联系：xingtutech@gmail.com ｜ 公众号「行途技术手记」
 
-## 行途仓库矩阵（引流与互链）
+## 行途仓库矩阵
 
 | 方向 | 仓库 | 一句话 |
 |---|---|---|
