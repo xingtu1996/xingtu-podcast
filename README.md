@@ -24,3 +24,12 @@
 ## 维护规则
 
 见 [AGENTS.md](AGENTS.md)：每日构建、文稿真源、音频命名、分层与付费墙、推送与回读纪律。可持续原则：仓库是中央大脑，任一 agent 读仓即可续产，不绑定单一平台。
+
+## 已上架平台（2026-12-30）
+
+- 小宇宙：15 集上线
+- Apple Podcasts：https://podcasts.apple.com/us/podcast/id6854006064 供应中
+- Spotify：已提交，处理中
+- Pocket Casts：https://pca.st/cdrahk4e 已提交
+- 喜马拉雅：https://www.ximalaya.com/album/135825046 逐集上传中
+- RSS：https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/feed.xml
