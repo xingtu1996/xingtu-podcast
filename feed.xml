@@ -30,7 +30,7 @@
 </description>
 <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-075</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-075.mp3" length="3011373" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep075-too-many-tools.mp3" length="3011373" type="audio/mpeg"/>
 </item>
 <item>
 <title>别一上线就接管：先让 AI 在影子里跑两周</title>
@@ -54,7 +54,7 @@
 </description>
 <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-072</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-072.mp3" length="3562797" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep072-shadow-mode.mp3" length="3562797" type="audio/mpeg"/>
 </item>
 <item>
 <title>演示全对，上线就错：先给 Agent 攒一套回归题库</title>
@@ -82,7 +82,7 @@
 </description>
 <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-071</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-071.mp3" length="3265965" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep071-regression-test-set.mp3" length="3265965" type="audio/mpeg"/>
 </item>
 <item>
 <title>演示全过了，验收卡住了：FDE 交付先把验收标准写死</title>
@@ -110,7 +110,7 @@
 </description>
 <pubDate>Sat, 19 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-064</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-064.mp3" length="2669613" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep064-fde-acceptance.mp3" length="2669613" type="audio/mpeg"/>
 </item>
 <item>
 <title>Agent 干了什么，你说得清吗：没有日志，就没有复盘</title>
@@ -132,7 +132,7 @@
 </description>
 <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-063</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-063.mp3" length="2742957" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep063-agent-logs.mp3" length="2742957" type="audio/mpeg"/>
 </item>
 <item>
 <title>FDE 报价别按人天算：客户买的不是你的时间，是一个结果</title>
@@ -160,7 +160,7 @@
 </description>
 <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-058</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-058.mp3" length="3425325" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep058-fde-pricing.mp3" length="3425325" type="audio/mpeg"/>
 </item>
 <item>
 <title>百分之九十九的组织都出过事，只有百分之六有管控链</title>
@@ -185,7 +185,7 @@
 那具体怎么做？安永给了四个动作。第一，按后果定权限。每个 Agent 的归属、用途、身份、权限，都要写清楚，权限多大，看它搞砸了后果多大。第二，给负责监督的人建可观测性。能发现异常、能看懂 Agent 干了什么，而不是等出事了再翻日志。第三，像测网络安全韧性一样测恢复能力。拿真实的故障场景演练，测技术，也测人。第四，算净价值，不只算生产力。算力、集成、监控、治理、恢复的成本，都要算</description>
 <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-050</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-050.mp3" length="2411565" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep050-agent-control-chain.mp3" length="2411565" type="audio/mpeg"/>
 </item>
 <item>
 <title>试点全过了，生产一个没上：AI 落地的三道坎</title>
@@ -222,7 +222,7 @@
 最后冷静一句。试点是手段，不是成绩。别数今年做了几个试点，数生产环境里，还跑着几个。</description>
 <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-042</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-042.mp3" length="2453397" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep042-pilot-to-production.mp3" length="2453397" type="audio/mpeg"/>
 </item>
 <item>
 <title>测试全绿了，文件却被清空了：Agent 完成率百分之九十五，安全完成率只有百分之三十七</title>
@@ -253,7 +253,7 @@
 第四，合并之前先看 diff。Agent 交上来的改动，不管测试绿不绿，先看一遍它到底改了哪些文件。只看测试结果就合并，等于把验收外包给了测试用例，而</description>
 <pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-034</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-034.mp3" length="2237997" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep034-agent-safety-completion.mp3" length="2237997" type="audio/mpeg"/>
 </item>
 <item>
 <title>AI 写代码多了百分之四十四，软件只多交了三成：评审成了瓶颈</title>
@@ -286,7 +286,7 @@
 第二类，FDE 同行，干交付现场的人。评审瓶颈，就是交</description>
 <pubDate>Wed, 11 Nov 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-027</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-027.mp3" length="3798189" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep027-review-bottleneck.mp3" length="3798189" type="audio/mpeg"/>
 </item>
 <item>
 <title>先定验收，再开工：AI 交付怎么算合格</title>
@@ -312,7 +312,7 @@
 </description>
 <pubDate>Mon, 02 Nov 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-018</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-018.mp3" length="4157221" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep018-acceptance-first.mp3" length="4157221" type="audio/mpeg"/>
 </item>
 <item>
 <title>省 token 的第一性原理：把不用推理的活，从模型手里拿回来</title>
@@ -336,7 +336,7 @@
 </description>
 <pubDate>Mon, 26 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-011</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-011.mp3" length="3611557" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep011-token-first-principles.mp3" length="3611557" type="audio/mpeg"/>
 </item>
 <item>
 <title>AI 落地缺的不是模型，是现场的人</title>
@@ -362,7 +362,7 @@ FDE 的工作法，我总结成六个字：进场、在场、离场。进场，�
 </description>
 <pubDate>Tue, 20 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-005</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-005.mp3" length="1257637" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep005-fde-on-site.mp3" length="1257637" type="audio/mpeg"/>
 </item>
 <item>
 <title>Harness 是工具还是规矩？同一模型，换套规矩表现差二十多个百分点</title>
@@ -384,7 +384,7 @@ FDE 的工作法，我总结成六个字：进场、在场、离场。进场，�
 </description>
 <pubDate>Mon, 19 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-004</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-004.mp3" length="2789221" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep004-harness-rules.mp3" length="2789221" type="audio/mpeg"/>
 </item>
 <item>
 <title>AI Agent 到底是什么：从会说话，到会干活</title>
@@ -406,7 +406,7 @@ FDE 的工作法，我总结成六个字：进场、在场、离场。进场，�
 </description>
 <pubDate>Sun, 18 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-003</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep-003.mp3" length="1111717" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep003-what-is-ai-agent.mp3" length="1111717" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
