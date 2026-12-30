@@ -8,7 +8,7 @@
 <itunes:author>行途 XingTu</itunes:author>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/cover.png"/>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 <itunes:owner><itunes:name>行途 XingTu</itunes:name><itunes:email>xingtutech@163.com</itunes:email></itunes:owner>
 <item>
 <title>工具越多，Agent 越容易选错</title>
