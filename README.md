@@ -29,7 +29,7 @@
 
 - 小宇宙：15 集上线
 - Apple Podcasts：https://podcasts.apple.com/us/podcast/id6854006064 供应中
-- Spotify：已提交，处理中
+- Spotify：https://open.spotify.com/show/41JkuyOzLg5RMG38
 - Pocket Casts：https://pca.st/cdrahk4e 已提交
 - 喜马拉雅：https://www.ximalaya.com/album/135825046 逐集上传中
 - RSS：https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/feed.xml
