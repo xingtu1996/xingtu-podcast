@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-31
+- feed.xml 完善标准字段：channel 补 atom:self/copyright/lastBuildDate/image/itunes:subtitle/summary/keywords/type；15 集补 link/author/itunes:author/duration/explicit/episodeType/image；修正 4 集 v2 enclosure length 与实际文件一致（此前仍为旧版长度），guid/pubDate/音频 URL 不变。
 - feed.xml 补标准 RSS owner 邮箱字段 managingEditor/webMaster（xingtutech@gmail.com），与 itunes:owner 一致，供小红书等平台 RSS 认领校验。
 - 平台巡检：5 平台 15 集已发布，喜马拉雅播放 530，小宇宙订阅 1。
 - 运营手册、开源边界、播客运营 Agent、仓库矩阵入仓 PR #15-#18。
