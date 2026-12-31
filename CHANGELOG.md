@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-31
+- feed.xml 补标准 RSS owner 邮箱字段 managingEditor/webMaster（xingtutech@gmail.com），与 itunes:owner 一致，供小红书等平台 RSS 认领校验。
 - 平台巡检：5 平台 15 集已发布，喜马拉雅播放 530，小宇宙订阅 1。
 - 运营手册、开源边界、播客运营 Agent、仓库矩阵入仓 PR #15-#18。
 - vault 台账 Draft PR #42。
