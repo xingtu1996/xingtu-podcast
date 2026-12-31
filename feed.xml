@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>行途播客｜AI Agent、FDE与AI落地实战</title>
 <link>https://github.com/xingtu1996/xingtu-podcast</link>
@@ -12,6 +12,15 @@
 <itunes:owner><itunes:name>行途 XingTu</itunes:name><itunes:email>xingtutech@gmail.com</itunes:email></itunes:owner>
 <managingEditor>xingtutech@gmail.com (行途 XingTu)</managingEditor>
 <webMaster>xingtutech@gmail.com (行途 XingTu)</webMaster>
+<atom:link href="https://xingtu1996.github.io/xingtu-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+<copyright>© 2026 行途 XingTu</copyright>
+<lastBuildDate>Thu, 31 Dec 2026 17:52:19 +0800</lastBuildDate>
+<ttl>60</ttl>
+<image><url>https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png</url><title>行途播客｜AI Agent、FDE与AI落地实战</title><link>https://github.com/xingtu1996/xingtu-podcast</link></image>
+<itunes:subtitle>AI Agent、FDE与AI落地实战</itunes:subtitle>
+<itunes:summary>行途播客，聊 AI Agent、FDE 与 AI 落地。每集一个现场问题，一份可复用清单。公众号「行途技术手记」。业内一线实际工作感悟与分享。</itunes:summary>
+<itunes:keywords>AI Agent,FDE,AI落地,Agent工程,技术管理</itunes:keywords>
+<itunes:type>episodic</itunes:type>
 <item>
 <title>工具越多，Agent 越容易选错</title>
 <description>大家好，这里是行途播客，我是行途。
@@ -35,6 +44,13 @@
 <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-075</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep075-too-many-tools.mp3" length="3011373" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>188</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>别一上线就接管：先让 AI 在影子里跑两周</title>
@@ -59,6 +75,13 @@
 <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-072</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep072-shadow-mode.mp3" length="3562797" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>223</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>演示全对，上线就错：先给 Agent 攒一套回归题库</title>
@@ -87,6 +110,13 @@
 <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-071</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep071-regression-test-set.mp3" length="3265965" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>204</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>演示全过了，验收卡住了：FDE 交付先把验收标准写死</title>
@@ -115,6 +145,13 @@
 <pubDate>Sat, 19 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-064</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep064-fde-acceptance.mp3" length="2669613" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>167</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>Agent 干了什么，你说得清吗：没有日志，就没有复盘</title>
@@ -137,6 +174,13 @@
 <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-063</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep063-agent-logs.mp3" length="2742957" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>171</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>FDE 报价别按人天算：客户买的不是你的时间，是一个结果</title>
@@ -165,6 +209,13 @@
 <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-058</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep058-fde-pricing.mp3" length="3425325" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>214</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>百分之九十九的组织都出过事，只有百分之六有管控链</title>
@@ -190,6 +241,13 @@
 <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-050</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep050-agent-control-chain.mp3" length="2411565" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>301</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>试点全过了，生产一个没上：AI 落地的三道坎</title>
@@ -227,6 +285,13 @@
 <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-042</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep042-pilot-to-production.mp3" length="2453397" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>275</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>测试全绿了，文件却被清空了：Agent 完成率百分之九十五，安全完成率只有百分之三十七</title>
@@ -258,6 +323,13 @@
 <pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-034</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep034-agent-safety-completion.mp3" length="2237997" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>280</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>AI 写代码多了百分之四十四，软件只多交了三成：评审成了瓶颈</title>
@@ -290,7 +362,14 @@
 第二类，FDE 同行，干交付现场的人。评审瓶颈，就是交</description>
 <pubDate>Wed, 11 Nov 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-027</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep027-review-bottleneck-v2.mp3" length="3798189" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep027-review-bottleneck-v2.mp3" length="6333668" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>395</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>先定验收，再开工：AI 交付怎么算合格</title>
@@ -316,7 +395,14 @@
 </description>
 <pubDate>Mon, 02 Nov 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-018</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep018-acceptance-first-v2.mp3" length="4157221" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep018-acceptance-first-v2.mp3" length="3961700" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>246</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>省 token 的第一性原理：把不用推理的活，从模型手里拿回来</title>
@@ -340,7 +426,14 @@
 </description>
 <pubDate>Mon, 26 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-011</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep011-token-first-principles-v2.mp3" length="3611557" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep011-token-first-principles-v2.mp3" length="3200612" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>199</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>AI 落地缺的不是模型，是现场的人</title>
@@ -367,6 +460,13 @@ FDE 的工作法，我总结成六个字：进场、在场、离场。进场，�
 <pubDate>Tue, 20 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-005</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep005-fde-on-site.mp3" length="1257637" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>157</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>Harness 是工具还是规矩？同一模型，换套规矩表现差二十多个百分点</title>
@@ -388,7 +488,14 @@ FDE 的工作法，我总结成六个字：进场、在场、离场。进场，�
 </description>
 <pubDate>Mon, 19 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-004</guid>
-<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep004-harness-rules-v2.mp3" length="2789221" type="audio/mpeg"/>
+<enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep004-harness-rules-v2.mp3" length="2897252" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>180</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 <item>
 <title>AI Agent 到底是什么：从会说话，到会干活</title>
@@ -411,6 +518,13 @@ FDE 的工作法，我总结成六个字：进场、在场、离场。进场，�
 <pubDate>Sun, 18 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-003</guid>
 <enclosure url="https://github.com/xingtu1996/xingtu-podcast/releases/download/free-15-v1/ep003-what-is-ai-agent.mp3" length="1111717" type="audio/mpeg"/>
+<link>https://github.com/xingtu1996/xingtu-podcast</link>
+<author>xingtutech@gmail.com (行途 XingTu)</author>
+<itunes:author>行途 XingTu</itunes:author>
+<itunes:duration>139</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/cover.png"/>
 </item>
 </channel>
 </rss>
