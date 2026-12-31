@@ -4,7 +4,7 @@
 <title>行途播客｜AI Agent、FDE与AI落地实战</title>
 <link>https://github.com/xingtu1996/xingtu-podcast</link>
 <language>zh-cn</language>
-<description>行途播客，一线技术经理聊 AI Agent、FDE 与 AI 落地。每集一个现场问题，一份可复用清单。公众号「行途技术手记」。业内一线实际工作感悟与分享。</description>
+<description>行途播客，聊 AI Agent、FDE 与 AI 落地。每集一个现场问题，一份可复用清单。公众号「行途技术手记」。业内一线实际工作感悟与分享。</description>
 <itunes:author>行途 XingTu</itunes:author>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
@@ -28,7 +28,7 @@
 
 这里是行途播客，我们明天见。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-075</guid>
@@ -52,7 +52,7 @@
 
 我是行途，今天就聊到这里。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-072</guid>
@@ -80,7 +80,7 @@
 
 我是行途，这一集就到这里。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-071</guid>
@@ -108,7 +108,7 @@
 
 最后收一句。FDE 的本事，一半在现场把东西做出来，另一半在开工之前，把做完长什么样，和客户一起钉在墙上。验收标准写得越早，交付那天越安静。这就是今天这一集，我们明天见。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Sat, 19 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-064</guid>
@@ -130,7 +130,7 @@
 
 最后冷静收个尾。模型决定一个 Agent 的上限，日志决定它的下限。上限决定它能干多难的活，下限决定它闯了祸之后，你能不能查清、能不能改好、敢不敢让它继续干。先把账记清楚，再谈放手。这就是今天这一集，我们明天见。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-063</guid>
@@ -158,7 +158,7 @@
 
 记住一句话：按人天报价，你在卖时间，时间永远有人比你便宜。按结果报价，你在卖确定性。客户现场最缺的，恰恰是确定性。这就是 FDE 该赚的那份钱。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-058</guid>
@@ -310,7 +310,7 @@
 
 说到底，模型负责写，你负责定义什么叫对。验收定得越早，返工来得越少。你把什么叫对说清楚，AI 才能放心地替你把活干完。我是行途，我们下期见。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Mon, 02 Nov 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-018</guid>
@@ -334,7 +334,7 @@
 
 说到底，模型负责推理，你负责把不用推理的活提前干完。活分得越清楚，账单越轻，效果越稳。我是行途，我们下期见。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Mon, 26 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-011</guid>
@@ -360,7 +360,7 @@ FDE 的工作法，我总结成六个字：进场、在场、离场。进场，�
 
 说到底，AI 时代最稀缺的不是更聪明的模型，是站在现场、听得懂两边语言的人。模型会继续便宜、继续变强，但最后那一百米，永远得有人自己走完。我是行途，我们下期见。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Tue, 20 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-005</guid>
@@ -382,7 +382,7 @@ FDE 的工作法，我总结成六个字：进场、在场、离场。进场，�
 
 说到底，模型还会继续便宜、继续变聪明，但真正拉开差距的，是谁先把规矩立起来。规矩立得越早，AI 替你干的活越多。我是行途，我们下期见。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Mon, 19 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-004</guid>
@@ -404,7 +404,7 @@ FDE 的工作法，我总结成六个字：进场、在场、离场。进场，�
 
 说到底，Agent 不是来替代你的，是把你从重复执行里捞出来，去干只有人能干的活：判断、拍板、和人打交道。头衔会过期，能力不会。我是行途，我们下期见。
 
-本节目文稿由行途撰写，音频由 AI 语音合成（AI 生成内容标识）。
+
 </description>
 <pubDate>Sun, 18 Oct 2026 08:00:00 +0800</pubDate>
 <guid isPermaLink="false">xingtu-podcast-ep-003</guid>
