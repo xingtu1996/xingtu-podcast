@@ -32,3 +32,5 @@
 - Pocket Casts：https://pca.st/cdrahk4e 已提交
 - 喜马拉雅：https://www.ximalaya.com/album/135825046 逐集上传中
 - RSS：https://raw.githubusercontent.com/xingtu1996/xingtu-podcast/main/feed.xml
+
+公众号已支持播客合集定时发表，付费仅文章。
